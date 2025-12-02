@@ -10,6 +10,8 @@
         <!-- Clase proveedora de la implementación (Hibernate) -->
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
 
+        <class>model.Departamento</class>
+        <class>model.Empleado</class>
 
         <properties>
             <!-- 1. CONFIGURACIÓN JDBC (CONEXIÓN) -->
